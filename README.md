@@ -1,0 +1,1 @@
+**Instruções:** Ao clonar este repositório, executar `mimic3_data/build_train.py` para criar o conjunto de treinamento completo.

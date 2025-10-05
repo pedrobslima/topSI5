@@ -1,0 +1,3 @@
+.venv
+mimic3_data.zip
+mimic3_data/mimic3_train.csv
